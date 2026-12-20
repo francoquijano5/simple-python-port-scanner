@@ -20,7 +20,7 @@ def scan_ports(ip, port_list):
             
         s.close()
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     target_ip = "127.0.0.1" # Escanea tu propia máquina (Localhost)
     ports_to_scan = [21, 22, 80, 443, 3306] # Puertos comunes
     
